@@ -29,6 +29,7 @@
 	},
 	"dependencies": {
 		"@pixlcore/xyops-sdk": "^1.0.4",
+		"@pixlcore/xyops-send": "^1.0.0",
 		"async": "2.6.4",
 		"class-plus": "^1.0.0",
 		"pixl-boot": "^2.0.6",
