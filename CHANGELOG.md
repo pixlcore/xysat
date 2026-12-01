@@ -1,5 +1,19 @@
 # xySat Changelog
 
+## Version v1.1.14
+
+> December 1, 2026
+
+- [`10e47cf`](https://github.com/pixlcore/xysat/commit/10e47cfdcebf39a2653c881c3e592465afcb7256): Dep: Bump Node.js to v24.23.0 for latest fixes.
+- [`1707058`](https://github.com/pixlcore/xysat/commit/170705814296e97649a7a5aff1cedb79502607ae): Version 1.1.14
+- [`3ed2e3c`](https://github.com/pixlcore/xysat/commit/3ed2e3c811685fcf4056aa787a2bbe9a15974333): Dep: Bump ws to 7.5.14 for vuln fix.
+- [`0cf586c`](https://github.com/pixlcore/xysat/commit/0cf586c2d373e7f4f694109b868da6e167e07471): Fix: Ensure uploaded job files have base filenames (no path delimiters).
+- [`8ce688f`](https://github.com/pixlcore/xysat/commit/8ce688fc9e0b41eca160a8d1670ffbad696be1e1): Feature: Add support for user content sections
+- [`133661a`](https://github.com/pixlcore/xysat/commit/133661ab1fb47e4c203dd1ccd327a539d8a3a4b4): Dep: Bump systeminformation to v5.3.31 for latest fixes.
+- [`fe850e9`](https://github.com/pixlcore/xysat/commit/fe850e9d8f82b577f9b18f10b8d10cf09956c814): Feature: Support xysend with terminal authentication metadata and cross-platform PATH setup
+- [`2cc416c`](https://github.com/pixlcore/xysat/commit/2cc416c26a5cfd9b13c1f40137365f17c69f8280): Dep: Add @pixlcore/xyops-send for terminal file upload feature.
+- [`bf6cf36`](https://github.com/pixlcore/xysat/commit/bf6cf361ff2cea4453d62555755a10e4b3649c25): Dep: Bump pixl-request to v2.6.15 for multipart upload retry/redirect fix.
+
 ## Version v1.1.13
 
 > November 26, 2026
