@@ -42,7 +42,7 @@
 		"pixl-xml": "^1.0.0",
 		"shell-quote": "1.12.0",
 		"systeminformation": "5.33.31",
-		"ws": "7.5.11",
+		"ws": "7.5.14",
 		"zigpty": "0.2.1"
 	}
 }
