@@ -1,5 +1,15 @@
 # xySat Changelog
 
+## Version v1.1.15
+
+> December 10, 2026
+
+- [`b576ef6`](https://github.com/pixlcore/xysat/commit/b576ef631bfb45e15c9df37c06d7a3667fa82cb7): Version 1.1.15
+- [`6c5aab3`](https://github.com/pixlcore/xysat/commit/6c5aab383869d3a38caef17ba1866b00e2fef5f9): Dep: Bump systeminformation to 5.33.33 for latest fixes.
+- [`b1ee771`](https://github.com/pixlcore/xysat/commit/b1ee77184941eec7d66c20c3a750addc8660a9fc): Dep: Bump Node.js to v24.24.0 for latest December 2026 release.
+- [`b5b0803`](https://github.com/pixlcore/xysat/commit/b5b08032e126f8e7260c2fcd75671128033fb9c6): Fix: Detect custom xySat installs and report unsupported self-upgrades
+- [`65ef04a`](https://github.com/pixlcore/xysat/commit/65ef04a5f4dc110c333460bb2082a707d214bb1d): Fix: WebSocket message validation and contain handler exceptions
+
 ## Version v1.1.14
 
 > December 1, 2026
