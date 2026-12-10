@@ -12,6 +12,8 @@ xySat authenticates using the `auth_token` in its generated configuration. This 
 
 If you would like to install xySat manually (for e.g. to run it as a non-root user), see below for the steps.
 
+If you install xySat in a custom directory, you'll need to upgrade it manually.  Automatic upgrades from xyOps use the standard install directory, `/opt/xyops/satellite` on Linux and macOS and `%ProgramFiles%\xyOps Satellite` on Windows.
+
 ### Linux
 
 <details><summary>Manual Linux Installation</summary>
@@ -29,7 +31,7 @@ We're not going to run this command as is, but we need the URL.  So copy the ful
 
 Make sure you copy over the auth token *exactly* as it is shown.  In the tarball URL replace `YOUR_ARCH` with either `x64` or `arm64`, depending on your server's architecture.
 
-Now, SSH to the Linux server you want to install xySat on.  Note that it needs to be installed in `/opt/xyops/satellite/` for everything to work correctly.  So you may need to become root to create this directory, but you can then `chown` it to another user before installing.  It is possible to run xySat in a different directory, but it is not recommended.
+Now, SSH to the Linux server you want to install xySat on.  You may need to become root to create `/opt/xyops/satellite/`, but you can then `chown` it to another user before installing.
 
 Here are the commands to get it installed and configured:
 
@@ -73,7 +75,7 @@ We're not going to run this command as is, but we need the URL.  So copy the ful
 
 Make sure you copy over the auth token *exactly* as it is shown.  In the tarball URL replace `YOUR_ARCH` with either `x64` (Intel) or `arm64` (Apple Silicon), depending on your Mac's architecture.
 
-Now, open Terminal.app on the macOS machine you want to install xySat on.  Note that it needs to be installed in the `/opt/xyops/satellite/` directory for everything to work correctly.  So you may need to become root to create this directory, but you can then `chown` it to another user before installing.  It is possible to run xySat in a different directory, but it is not recommended.
+Now, open Terminal.app on the macOS machine you want to install xySat on.  You may need to become root to create `/opt/xyops/satellite/`, but you can then `chown` it to another user before installing.
 
 Here are the commands to get it installed and configured:
 
