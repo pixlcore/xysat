@@ -34,6 +34,7 @@ stream.on('json', function(job) {
 		job: job.id,
 		server: job.server,
 		web_hook: params.web_hook,
+		auth: job.auth_token,
 		text: params.text || ''
 	};
 	
