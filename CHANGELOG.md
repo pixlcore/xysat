@@ -1,5 +1,12 @@
 # xySat Changelog
 
+## Version v1.1.16
+
+> December 18, 2026
+
+- [`491b6b4`](https://github.com/pixlcore/xysat/commit/491b6b4a366869dd732064e020191ea200156679): Version 1.1.16
+- [`39df633`](https://github.com/pixlcore/xysat/commit/39df63328ccfd7c6d7c54c39f7a64160ffc742c3): Fix: Send job auth token when firing web hooks
+
 ## Version v1.1.15
 
 > December 10, 2026
