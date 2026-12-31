@@ -1,5 +1,13 @@
 # xySat Changelog
 
+## Version v1.1.17
+
+> December 31, 2026
+
+- [`d319457`](https://github.com/pixlcore/xysat/commit/d3194576ae902b1bfe17b00a08389d80a0bb62ad): Version 1.1.17
+- [`4ab57d2`](https://github.com/pixlcore/xysat/commit/4ab57d2f2c3c284ec0a07b52718675eb2ce99010): Dep: Bump ws to v7.5.16 for vuln fix.
+- [`d34a543`](https://github.com/pixlcore/xysat/commit/d34a5436ea91d57a9b47d7017526d02bbd6f290b): Dep: Bump systeminformation to v5.33.47 for latest fixes.
+
 ## Version v1.1.16
 
 > December 18, 2026
